@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix Clone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+    }
+
+    header{
+      padding:20px 50px;
+      background:#000;
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    header h1{
+      color:red;
+      font-size:40px;
+    }
+
+    .banner{
+      height:70vh;
+      background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1400&auto=format&fit=crop') center/cover;
+      display:flex;
+      align-items:flex-end;
+      padding:50px;
+    }
+
+    .banner-content h2{
+      font-size:50px;
+      margin-bottom:10px;
+    }
+
+    .banner-content p{
+      max-width:500px;
+      line-height:1.5;
+    }
+
+    .movies{
+      padding:20px 50px;
+    }
+
+    .movies h2{
+      margin-bottom:20px;
+    }
+
+    .movie-row{
+      display:flex;
+      gap:15px;
+      overflow-x:auto;
+    }
+
+    .movie-row::-webkit-scrollbar{
+      display:none;
+    }
+
+    .movie-card{
+      min-width:220px;
+      transition:0.3s;
+      cursor:pointer;
+    }
+
+    .movie-card img{
+      width:100%;
+      border-radius:10px;
+    }
+
+    .movie-card:hover{
+      transform:scale(1.08);
+    }
+
+    .movie-title{
+      margin-top:10px;
+      text-align:center;
+    }
+
+    @media(max-width:768px){
+      .banner-content h2{
+        font-size:30px;
+      }
+
+      .movie-card{
+        min-width:160px;
+      }
+
+      header{
+        padding:15px 20px;
+      }
+
+      .movies{
+        padding:20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>NETFLIX</h1>
+  </header>
+
+  <section class="banner">
+    <div class="banner-content">
+      <h2>Unlimited Movies</h2>
+      <p>
+        Watch trending movies, series, action films, anime and more.
+      </p>
+    </div>
+  </section>
+
+  <section class="movies">
+    <h2>Trending Now</h2>
+
+    <div class="movie-row">
+
+      <div class="movie-card">
+        <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+        <div class="movie-title">The Dark Knight</div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg">
+        <div class="movie-title">Wonder Woman</div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://image.tmdb.org/t/p/w500/6ELCZlTA5lGUops70hKdB83WJxH.jpg">
+        <div class="movie-title">Avengers</div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://image.tmdb.org/t/p/w500/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg">
+        <div class="movie-title">Ad Astra</div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://image.tmdb.org/t/p/w500/yXNVcG0C7Oymg9F9ecXa9MWVwj8.jpg">
+        <div class="movie-title">Interstellar</div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://image.tmdb.org/t/p/w500/rSPw7tgCH9c6NqICZef4kZjFOQ5.jpg">
+        <div class="movie-title">Batman Begins</div>
+      </div>
+
+    </div>
+  </section>
+<section class="movies">
+  <h2>Popular Movies</h2>
+
+  <div class="movie-row">
+
+    <a href="https://www.youtube.com/watch?v=EXeTwQWrcwY" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg">
+      <div class="movie-title">The Dark Knight</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=zSWdZVtXT7E" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/yXNVcG0C7Oymg9F9ecXa9MWVwj8.jpg">
+      <div class="movie-title">Interstellar</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=TcMBFSGVi1c" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/6ELCZlTA5lGUops70hKdB83WJxH.jpg">
+      <div class="movie-title">Avengers Endgame</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=8hP9D6kZseM" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg">
+      <div class="movie-title">Ad Astra</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=1roy4o4tqQM" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ.jpg">
+      <div class="movie-title">Wonder Woman</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=DXSJmYh7gVk" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/rSPw7tgCH9c6NqICZef4kZjFOQ5.jpg">
+      <div class="movie-title">Batman Begins</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=YoHD9XEInc0" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg">
+      <div class="movie-title">Inception</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=6ZfuNTqbHE8" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg">
+      <div class="movie-title">Infinity War</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=vKQi3bBA1y8" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg">
+      <div class="movie-title">Matrix</div>
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=QkZxoko_HC0" target="_blank" class="movie-card">
+      <img src="https://image.tmdb.org/t/p/w500/9O1Iy9od7uW2M6A1H4J6sF6J7tD.jpg">
+      <div class="movie-title">Joker</div>
+    </a>
+
+  </div>
+</section>
+
+<style>
+.movie-row{
+  display:flex;
+  gap:15px;
+  overflow-x:auto;
+  padding:20px 0;
+}
+
+.movie-row::-webkit-scrollbar{
+  display:none;
+}
+
+.movie-card{
+  min-width:220px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.movie-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.movie-card:hover{
+  transform:scale(1.08);
+}
+
+.movie-title{
+  text-align:center;
+  margin-top:10px;
+  font-size:18px;
+}
+</style>
+</body>
+</html>
